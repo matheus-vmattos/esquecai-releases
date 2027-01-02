@@ -1,8 +1,8 @@
-version: 0.99.90
+version: 0.99.91
 files:
-  - url: https://github.com/matheus-vmattos/esquecai-releases/releases/download/v0.99.90/esquecai-0.99.90-setup.exe
-    sha512: nMFVNNcttILIKeqUELvDPguoPmiHmGM2zX1o1+umhhi0YRLRpy8Ifd2RjJdchX5QS4wfJjC0ePhQ+vuD/mHzDA==
-    size: 126640529
-path: https://github.com/matheus-vmattos/esquecai-releases/releases/download/v0.99.90/esquecai-0.99.90-setup.exe
-sha512: nMFVNNcttILIKeqUELvDPguoPmiHmGM2zX1o1+umhhi0YRLRpy8Ifd2RjJdchX5QS4wfJjC0ePhQ+vuD/mHzDA==
-releaseDate: '2027-01-02T00:30:38.525Z'
+  - url: https://github.com/matheus-vmattos/esquecai-releases/releases/download/v0.99.91/esquecai-0.99.91-setup.exe
+    sha512: rL77fokTvLa1ejv4qhn7heBr4RJkkBO/rhKC+QoIN4Rdq3ku4tOT9DViEPtFuNI2EdQeyO/c57ZuhMpX6ZVF+Q==
+    size: 136911317
+path: https://github.com/matheus-vmattos/esquecai-releases/releases/download/v0.99.91/esquecai-0.99.91-setup.exe
+sha512: rL77fokTvLa1ejv4qhn7heBr4RJkkBO/rhKC+QoIN4Rdq3ku4tOT9DViEPtFuNI2EdQeyO/c57ZuhMpX6ZVF+Q==
+releaseDate: '2027-01-02T02:28:02.525Z'
